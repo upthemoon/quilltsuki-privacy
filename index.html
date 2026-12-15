@@ -30,9 +30,9 @@
 <!-- ============================== JAPANESE ============================== -->
 <section id="ja">
 <h1>Quilltsuki プライバシーポリシー</h1>
-<p class="meta">最終更新日: 2026年6月3日 / 発効日: 2026年6月3日 (v2.0 対応)</p>
+<p class="meta">最終更新日: 2026年12月15日 / 発効日: 2026年12月15日 (v2.2 対応)</p>
 
-<p>本プライバシーポリシー（以下「本ポリシー」）は、Up the Moon 合同会社（以下「当方」）が提供するモバイルアプリケーション「Quilltsuki」（以下「本アプリ」）における、利用者（以下「ユーザー」）の個人情報の取扱いについて定めるものです。v2.0 で「友達カレンダー」「クラウドバックアップ」機能が追加されたため、対応箇所を改訂しています。</p>
+<p>本プライバシーポリシー（以下「本ポリシー」）は、Up the Moon 合同会社（以下「当方」）が提供するモバイルアプリケーション「Quilltsuki」（以下「本アプリ」）における、利用者（以下「ユーザー」）の個人情報の取扱いについて定めるものです。v2.0 で「友達カレンダー」「クラウドバックアップ」機能が追加されたため、対応箇所を改訂しています。iOS 版 v2.2.0 で追加した更新の確認について記載し、v2.0.3 で終了した広告の説明を改めました。</p>
 
 <h2>1. 基本方針</h2>
 <p>本アプリは、ユーザーの写真と一行日記を <strong>端末ローカル + 当方が運営するクラウド (Supabase)</strong> に保存します。クラウドへの送信は、ユーザーが本アプリで日記を保存した時点で自動的に行われ、機種変更時の復元と友達カレンダー機能の前提となります。広告ネットワークや分析事業者などの第三者には一切共有しません。</p>
@@ -71,11 +71,6 @@
       <td>毎晩のリマインダー通知（ユーザーが許可した場合のみ）</td>
       <td>端末内のみ</td>
     </tr>
-    <tr>
-      <td>App Tracking Transparency 用識別子（IDFA・許可した場合のみ）</td>
-      <td>無料利用者向け広告の関連性向上。許可しなくても全機能を利用できます。</td>
-      <td>OS および広告 SDK が管理（当方サーバーには保存しません）</td>
-    </tr>
   </tbody>
 </table>
 
@@ -95,8 +90,9 @@
 <ul>
   <li><strong>Supabase（データベース / Storage / Auth）</strong>: 日記データと友達情報の保管。東京リージョンで運用。</li>
   <li><strong>RevenueCat</strong>: アプリ内課金 (Quilltsuki Pro) の管理。Apple ID やクレジットカード情報は受領しません（Apple が処理します）。</li>
-  <li><strong>Google AdMob</strong>: 無料利用者向けバナー広告。広告 ID（IDFA）の利用は ATT で許可した場合のみ。</li>
+  <li><strong>Apple（App Store の公開情報）</strong>: iOS 版 v2.2.0 からは、新しいバージョンが出ているかを確かめるため、App Store の公開情報を 24 時間に 1 回まで取得します。本アプリが問い合わせに付けるのは Quilltsuki のアプリ番号だけで、写真・日記・匿名アカウント識別子は送りません。通信の性質上、IP アドレスなどの接続情報は Apple に伝わります。</li>
 </ul>
+<p>広告について: 本アプリは v2.0.3 で広告を終了しました。現在のバージョンに広告はなく、広告 ID（IDFA）も利用しません。v2.0.3 より前の一部の iOS 版では、無料でお使いの場合に Google AdMob のバナー広告が表示されることがあります。広告 ID は、利用を許可した場合に限って使われます。</p>
 
 <h2>5. 外部分析サービス</h2>
 <p>本アプリは、Google Analytics、Firebase Analytics 等の <strong>分析 SDK は一切利用していません</strong>。クラッシュレポートサービスも利用していません。</p>
@@ -108,7 +104,6 @@
   <li><strong>カメラ</strong>: 友達追加時の QR コード読み取りに使用。撮影画像は保存しません。</li>
   <li><strong>Bluetooth</strong>: 友達との対面検知（§3 参照）。</li>
   <li><strong>通知</strong>: 毎晩のリマインダー送信。</li>
-  <li><strong>App Tracking Transparency</strong>: 広告 ID の利用許可（無料版のみ）。</li>
 </ul>
 
 <h2>7. データの保持と削除</h2>
@@ -135,9 +130,9 @@
 <!-- ============================== ENGLISH ============================== -->
 <section id="en">
 <h1>Quilltsuki Privacy Policy</h1>
-<p class="meta">Last updated: June 3, 2026 / Effective: June 3, 2026 (v2.0)</p>
+<p class="meta">Last updated: December 15, 2026 / Effective: December 15, 2026 (v2.2)</p>
 
-<p>This Privacy Policy explains how Up the Moon LLC ("we", "us") handles user data in the mobile application "Quilltsuki" (the "App"). This revision reflects the v2.0 update, which adds the Friend Calendar feature and cloud backup.</p>
+<p>This Privacy Policy explains how Up the Moon LLC ("we", "us") handles user data in the mobile application "Quilltsuki" (the "App"). This revision reflects the v2.0 update, which adds the Friend Calendar feature and cloud backup. This revision describes the update check added in v2.2.0 on iOS and updates the advertising section, as ads were removed in v2.0.3.</p>
 
 <h2>1. Our principle</h2>
 <p>The App stores your photos and one-line entries <strong>both on your device and in our cloud (Supabase)</strong>. The cloud copy is created automatically when you save an entry and powers device migration and the Friend Calendar feature. We do not share your data with any advertising network or analytics provider.</p>
@@ -152,7 +147,6 @@
     <tr><td>Friend code (8-char random alphanumeric)</td><td>Friend addition. Shared only via manual input or QR code, by you.</td><td>Supabase Database</td></tr>
     <tr><td>Bluetooth Low Energy rotating identifier (16-byte anonymous id)</td><td>Friend encounter detection. Rotates every 15 minutes and cannot be reversed without our server-held secret. No location data.</td><td>Used on server for matching; only the encounter timestamp and approximate signal strength (RSSI) are stored.</td></tr>
     <tr><td>Notification settings / token</td><td>Optional nightly reminders</td><td>On-device only</td></tr>
-    <tr><td>App Tracking Transparency identifier (IDFA, if you consent)</td><td>Ad relevance for free users. Declining has no effect on app functionality.</td><td>Managed by the OS and ad SDK; not stored on our servers.</td></tr>
   </tbody>
 </table>
 
@@ -172,8 +166,9 @@
 <ul>
   <li><strong>Supabase (Database / Storage / Auth)</strong>: stores diary data and friend records in the Tokyo region.</li>
   <li><strong>RevenueCat</strong>: in-app purchase management for Quilltsuki Pro. We do not receive your Apple ID or credit card details (handled by Apple).</li>
-  <li><strong>Google AdMob</strong>: banner ads for free users. Uses the advertising identifier only if you grant ATT consent.</li>
+  <li><strong>Apple (public App Store information)</strong>: starting with v2.2.0 on iOS, the App retrieves public App Store information no more than once every 24 hours to check whether a new version is available. The only value the App includes in the request is Quilltsuki's App Store ID. Photos, entries, and your anonymous account identifier are not sent. As with any internet connection, Apple receives connection details such as your IP address.</li>
 </ul>
+<p>Advertising: ads were removed in v2.0.3. Current versions show no ads and do not use the advertising identifier (IDFA). Some iOS versions before v2.0.3 may show Google AdMob banner ads to free users. The App uses the advertising identifier only if you grant permission.</p>
 
 <h2>5. External analytics</h2>
 <p>The App does <strong>not</strong> use any analytics SDK (Google Analytics, Firebase Analytics, etc.) or crash reporting service.</p>
@@ -185,7 +180,6 @@
   <li><strong>Camera</strong>: to scan a friend's QR code. We do not save captured images.</li>
   <li><strong>Bluetooth</strong>: for friend encounter detection (see §3).</li>
   <li><strong>Notifications</strong>: for the optional nightly reminder.</li>
-  <li><strong>App Tracking Transparency</strong>: ad identifier consent (free version only).</li>
 </ul>
 
 <h2>7. Data retention and deletion</h2>
