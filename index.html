@@ -30,12 +30,12 @@
 <!-- ============================== JAPANESE ============================== -->
 <section id="ja">
 <h1>Quilltsuki プライバシーポリシー</h1>
-<p class="meta">最終更新日: 2026年12月15日 / 発効日: 2026年12月15日 (v2.2 対応)</p>
+<p class="meta">最終更新日: 2026年12月24日 / 発効日: 2026年12月24日 (v2.2 対応)</p>
 
 <p>本プライバシーポリシー（以下「本ポリシー」）は、Up the Moon 合同会社（以下「当方」）が提供するモバイルアプリケーション「Quilltsuki」（以下「本アプリ」）における、利用者（以下「ユーザー」）の個人情報の取扱いについて定めるものです。v2.0 で「友達カレンダー」「クラウドバックアップ」機能が追加されたため、対応箇所を改訂しています。iOS 版 v2.2.0 で追加した更新の確認について記載し、v2.0.3 で終了した広告の説明を改めました。</p>
 
 <h2>1. 基本方針</h2>
-<p>本アプリは、ユーザーの写真と一行日記を <strong>端末ローカル + 当方が運営するクラウド (Supabase)</strong> に保存します。クラウドへの送信は、ユーザーが本アプリで日記を保存した時点で自動的に行われ、機種変更時の復元と友達カレンダー機能の前提となります。広告ネットワークや分析事業者などの第三者には一切共有しません。</p>
+<p>本アプリは、ユーザーの写真と一行日記を <strong>端末ローカル + 当方が運営するクラウド (Supabase)</strong> に保存します。クラウドへの送信は、ユーザーが本アプリで日記を保存した時点で自動的に行われ、端末の写真のファイルが読めなくなったときの取り直しと、友達カレンダー機能に使います。別の端末へ日記を移す機能は、現在ありません。広告ネットワークや分析事業者などの第三者には一切共有しません。</p>
 
 <h2>2. 取得する情報</h2>
 <table>
@@ -43,7 +43,7 @@
   <tbody>
     <tr>
       <td>写真（フォトライブラリから選択した画像）</td>
-      <td>本アプリの中核機能（写真と一行日記の記録 / 機種変更時の復元 / 友達カレンダー閲覧）</td>
+      <td>本アプリの中核機能（写真と一行日記の記録 / 同じ端末での写真の取り直し / 友達カレンダー閲覧）</td>
       <td>端末ローカル + Supabase Storage（東京リージョン）</td>
     </tr>
     <tr>
@@ -107,8 +107,12 @@
 </ul>
 
 <h2>7. データの保持と削除</h2>
-<p>ユーザーはいつでも本アプリの「設定」 → 「すべてのエントリを削除」から、保存された全データを削除できます。クラウド上のデータも同時に削除されます。本アプリをアンインストールしても、クラウド上のデータは残るため、データを完全に削除したい場合は事前に上記の操作を行ってください。</p>
-<p>対面記録 (friend_encounters) は友達 1 人につき最新 1 行のみ保持され、新しい対面で上書きされます。アプリをアンインストール後、関連レコードは Supabase の cascade delete によって削除されます。</p>
+<p>本アプリの「設定」→「すべての記録を消去…」から、この端末にある日記と、それに関連する写真の削除を行えます。クラウドにある分も、あわせて削除の処理を行います。通信や同期の状況により、クラウドの削除が後になったり、完了しなかったりすることがあります。</p>
+<p>日記を削除すると、クラウドの一行日記の本文は消去されます。同期のため、日記の日付、削除した日時、更新の番号などの記録は残ります。以前の版で削除した日記では、写真の保存場所を示す文字が残っている場合があります。</p>
+<p>この操作では、端末の写真アプリにある元の写真、友達の登録、対面記録、友達コード、匿名のアカウント ID は削除されません。友達の登録とその友達との対面記録は、友達の画面の「友達を解除する」で削除できます。友達が自分の端末に保存した内容は、当社では削除できません。</p>
+<p>本アプリをアンインストールしても、クラウド上のデータは残ります。日記を消したい場合は、アンインストールの前に上記の操作を行ってください。</p>
+<p>アカウント ID を含むデータの削除や開示などのご相談は、11 章の連絡先で受け付けます。本アプリは氏名やメールアドレスを登録しないため、ご本人のデータかどうかを確かめられず、ご希望に沿えない場合があります。</p>
+<p>対面記録 (friend_encounters) は友達 1 人につき最新 1 行のみ保持され、新しい対面で上書きされます。アンインストールしただけでは削除されません。友達を解除したとき、またはアカウントが削除されたときに、あわせて削除されます。</p>
 
 <h2>8. データの所在地</h2>
 <p>クラウドデータは Supabase の東京 (ap-northeast-1) リージョンで保管されます。</p>
@@ -130,18 +134,18 @@
 <!-- ============================== ENGLISH ============================== -->
 <section id="en">
 <h1>Quilltsuki Privacy Policy</h1>
-<p class="meta">Last updated: December 15, 2026 / Effective: December 15, 2026 (v2.2)</p>
+<p class="meta">Last updated: December 24, 2026 / Effective: December 24, 2026 (v2.2)</p>
 
 <p>This Privacy Policy explains how Up the Moon LLC ("we", "us") handles user data in the mobile application "Quilltsuki" (the "App"). This revision reflects the v2.0 update, which adds the Friend Calendar feature and cloud backup. This revision describes the update check added in v2.2.0 on iOS and updates the advertising section, as ads were removed in v2.0.3.</p>
 
 <h2>1. Our principle</h2>
-<p>The App stores your photos and one-line entries <strong>both on your device and in our cloud (Supabase)</strong>. The cloud copy is created automatically when you save an entry and powers device migration and the Friend Calendar feature. We do not share your data with any advertising network or analytics provider.</p>
+<p>The App stores your photos and one-line entries <strong>both on your device and in our cloud (Supabase)</strong>. The cloud copy is created automatically when you save an entry and is used to fetch a photo again on the same device if its file can no longer be read, and for the Friend Calendar feature. The App currently has no feature to move your diary to another device. We do not share your data with any advertising network or analytics provider.</p>
 
 <h2>2. Data we handle</h2>
 <table>
   <thead><tr><th>Data</th><th>Purpose</th><th>Where stored</th></tr></thead>
   <tbody>
-    <tr><td>Photos (chosen from your photo library)</td><td>Core feature: one photo + one line per day, device migration restore, friend calendar viewing</td><td>On-device + Supabase Storage (Tokyo region)</td></tr>
+    <tr><td>Photos (chosen from your photo library)</td><td>Core feature: one photo + one line per day, re-fetching photos on the same device, friend calendar viewing</td><td>On-device + Supabase Storage (Tokyo region)</td></tr>
     <tr><td>Text (your one-line entries, timestamp)</td><td>Same as above</td><td>On-device + Supabase Database (Tokyo region)</td></tr>
     <tr><td>Anonymous account identifier (auto-generated UUID)</td><td>To associate cloud data with your account. No name, email, or other personal identifier is linked.</td><td>Supabase Auth</td></tr>
     <tr><td>Friend code (8-char random alphanumeric)</td><td>Friend addition. Shared only via manual input or QR code, by you.</td><td>Supabase Database</td></tr>
@@ -183,8 +187,12 @@
 </ul>
 
 <h2>7. Data retention and deletion</h2>
-<p>You can erase all your data anytime via Settings → "Delete all entries". The cloud copy is removed at the same time. Uninstalling the App does <strong>not</strong> remove cloud data — please perform the in-app deletion first if you want a clean removal.</p>
-<p>Encounter records (`friend_encounters`) keep at most one row per friend, overwritten by the latest encounter. Related rows are removed via Supabase cascade delete after account deletion.</p>
+<p>You can delete the diary entries on this device and their related photos from "Settings" → "Erase all entries…" in the App. The App also processes the deletion of the copies stored in the cloud. Depending on your connection and the state of syncing, deletion from the cloud may be delayed or may not complete.</p>
+<p>When an entry is deleted, the text of the one-line diary stored in the cloud is erased. For syncing, records such as the date of the entry, the time of deletion and the revision number remain. For entries deleted with an earlier version of the App, text indicating where a photo was stored may remain.</p>
+<p>This operation does not delete the original photos in your device's photo library, your friends, encounter records, your friend code, or your anonymous account ID. You can delete a friend and the encounter records with that friend by choosing to remove the friend on the friend screen. We cannot delete content that a friend has saved on their own device.</p>
+<p>Data in the cloud remains even if you uninstall the App. If you want to delete your diary, please do the above before uninstalling.</p>
+<p>For requests about your data, including deletion of your account ID or disclosure, please contact us using the details in Section 11. Because the App does not register your name or email address, we may be unable to confirm that the data is yours and may not be able to fulfil your request.</p>
+<p>Encounter records (`friend_encounters`) keep at most one row per friend, overwritten by the latest encounter. They are not deleted by uninstalling the App alone. They are deleted when you remove the friend, or when the account is deleted.</p>
 
 <h2>8. Data location</h2>
 <p>Cloud data is stored in Supabase's Tokyo (ap-northeast-1) region.</p>
