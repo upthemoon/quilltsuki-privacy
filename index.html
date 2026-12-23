@@ -75,13 +75,13 @@
 </table>
 
 <h2>3. 友達カレンダー機能と Bluetooth について</h2>
-<p>v2.0 で追加された友達カレンダー機能は、Bluetooth Low Energy で「相手が物理的に近くにいたこと」を検知し、対面成立後 <strong>24 時間に限り</strong> 互いのカレンダーを閲覧できる仕組みです。</p>
+<p>v2.0 で追加された友達カレンダー機能は、Bluetooth Low Energy で「相手が物理的に近くにいたこと」を検知し、最後に対面を検知してから <strong>24 時間のあいだ</strong>、互いのカレンダーを読み込める仕組みです。見られる日記には、対面した日のものだけでなく、過去の日記も含まれます。</p>
 <ul>
   <li><strong>送信内容</strong>: 16 バイトの rotating identifier のみ。15 分毎に自動更新されます。</li>
   <li><strong>位置情報は一切利用しません</strong>。Core Location API は本アプリのソースコード中で呼び出していません。</li>
   <li><strong>友達でない人の識別子はサーバー側で破棄</strong> され、データベースに記録されません。</li>
   <li><strong>保存される情報</strong>: 対面成立時刻と RSSI 整数値のみ。座標・端末名・MAC アドレスは保存しません。</li>
-  <li><strong>24 時間経過後は自動的に閲覧権限を失います</strong>。サーバー側 RLS で技術的に強制されます。</li>
+  <li><strong>最後の対面から 24 時間を過ぎるか、友達の解除が完了すると、新しくカレンダーを読み込むことはできなくなります</strong>。サーバー側で制限します。すでに読み込んだ日記や写真は、その後もしばらく表示されることがあります。</li>
   <li><strong>無効化方法</strong>: iOS 設定 → Quilltsuki → Bluetooth を OFF にすると対面検知は完全停止します。日記の記録・自分のカレンダー閲覧・課金管理など他の機能は引き続き利用できます。</li>
 </ul>
 
@@ -155,13 +155,13 @@
 </table>
 
 <h2>3. Friend Calendar feature and Bluetooth</h2>
-<p>The Friend Calendar feature added in v2.0 detects, via Bluetooth Low Energy, that another user was physically near you. After an encounter is established, each user's calendar is visible to the other for <strong>24 hours</strong>.</p>
+<p>The Friend Calendar feature added in v2.0 detects, via Bluetooth Low Energy, that another user was physically near you. For <strong>24 hours</strong> after the most recent encounter is detected, each user can load the other's calendar. This includes past entries, not only entries from the day you met.</p>
 <ul>
   <li><strong>Transmitted payload</strong>: a 16-byte rotating identifier that updates every 15 minutes.</li>
   <li><strong>No location data is collected.</strong> The App's source code does not call any Core Location API.</li>
   <li><strong>Identifiers from non-friends are discarded server-side</strong> and never stored in the database.</li>
   <li><strong>Stored information</strong>: only the encounter timestamp and integer RSSI. No coordinates, device names, or MAC addresses.</li>
-  <li><strong>Access automatically revokes after 24 hours</strong>. Enforced technically by server-side row-level security.</li>
+  <li><strong>Once 24 hours have passed since the most recent encounter, or the friend has been removed, the calendar can no longer be newly loaded</strong>. This is restricted on our server. Entries and photos that were already loaded may remain visible for a while.</li>
   <li><strong>How to disable</strong>: iOS Settings → Quilltsuki → Bluetooth off. Encounter detection stops completely. Diary writing, your own calendar, and in-app purchases remain available.</li>
 </ul>
 
